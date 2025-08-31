@@ -1,0 +1,326 @@
+
+<!DOCTYPE html>
+<html lang='es'>
+<head>
+  <meta charset='UTF-8'>
+  <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+  <title>ChatGPT para RR.HH.</title>
+  <link rel='stylesheet' href='style.css'>
+  <script>
+function copyPrompt(button) {
+  const card = button.closest('.prompt-card');
+  const text = card.querySelector('p').innerText;
+  navigator.clipboard.writeText(text).then(() => {
+    const original = button.innerText;
+    button.innerText = 'Copiado';
+    setTimeout(() => { button.innerText = original; }, 1500);
+  });
+}
+</script>
+</head>
+<body>
+  <header>
+    <h1>ChatGPT para RR.HH.</h1>
+    <p>Indicaciones dirigidas a equipos de recursos humanos para reclutamiento, gestión del talento, políticas y desarrollo de empleados.</p>
+  </header>
+  <div class='container'>
+    <section><h2>Reclutamiento y selección</h2>
+    <div class="prompt-card">
+      <h3>Redactar una descripción de puesto</h3>
+      <p>Genere una descripción atractiva para el puesto de [cargo], resaltando responsabilidades y requisitos.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Genere%20una%20descripci%C3%B3n%20atractiva%20para%20el%20puesto%20de%20%5Bcargo%5D%2C%20resaltando%20responsabilidades%20y%20requisitos." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Crear preguntas de entrevista técnica</h3>
+      <p>Formule cinco preguntas para evaluar habilidades en [tema] para candidatos de [cargo].</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Formule%20cinco%20preguntas%20para%20evaluar%20habilidades%20en%20%5Btema%5D%20para%20candidatos%20de%20%5Bcargo%5D." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Diseñar un proceso de selección</h3>
+      <p>Elabore un flujo de reclutamiento para [departamento], desde la publicación hasta la oferta.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Elabore%20un%20flujo%20de%20reclutamiento%20para%20%5Bdepartamento%5D%2C%20desde%20la%20publicaci%C3%B3n%20hasta%20la%20oferta." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Evaluar currículums según criterios</h3>
+      <p>Dado este conjunto de CVs [pegar datos] y criterios [lista], seleccione los candidatos más adecuados y explique.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Dado%20este%20conjunto%20de%20CVs%20%5Bpegar%20datos%5D%20y%20criterios%20%5Blista%5D%2C%20seleccione%20los%20candidatos%20m%C3%A1s%20adecuados%20y%20explique." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Redactar una invitación a entrevista</h3>
+      <p>Escriba un correo a un candidato invitándolo a una entrevista, incluyendo detalles de fecha y proceso.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Escriba%20un%20correo%20a%20un%20candidato%20invit%C3%A1ndolo%20a%20una%20entrevista%2C%20incluyendo%20detalles%20de%20fecha%20y%20proceso." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Proponer estrategias de employer branding</h3>
+      <p>Sugiera acciones para mejorar la reputación de la empresa y atraer talento en [industria].</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Sugiera%20acciones%20para%20mejorar%20la%20reputaci%C3%B3n%20de%20la%20empresa%20y%20atraer%20talento%20en%20%5Bindustria%5D." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    </section><section><h2>Gestión del talento y desempeño</h2>
+    <div class="prompt-card">
+      <h3>Crear un plan de desarrollo individual</h3>
+      <p>Diseñe un plan para el crecimiento profesional de [empleado] basado en sus objetivos y habilidades actuales.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Dise%C3%B1e%20un%20plan%20para%20el%20crecimiento%20profesional%20de%20%5Bempleado%5D%20basado%20en%20sus%20objetivos%20y%20habilidades%20actuales." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Redactar evaluaciones de desempeño</h3>
+      <p>Estructure una evaluación de desempeño semestral para [puesto], con competencias y escalas de valoración.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Estructure%20una%20evaluaci%C3%B3n%20de%20desempe%C3%B1o%20semestral%20para%20%5Bpuesto%5D%2C%20con%20competencias%20y%20escalas%20de%20valoraci%C3%B3n." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Diseñar un programa de reconocimiento</h3>
+      <p>Proponga un programa para reconocer y recompensar el buen desempeño de los empleados.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Proponga%20un%20programa%20para%20reconocer%20y%20recompensar%20el%20buen%20desempe%C3%B1o%20de%20los%20empleados." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Elaborar un plan de sucesión</h3>
+      <p>Identifique posibles sucesores para [cargo clave] y recomiende acciones para prepararlos.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Identifique%20posibles%20sucesores%20para%20%5Bcargo%20clave%5D%20y%20recomiende%20acciones%20para%20prepararlos." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Analizar datos de rotación</h3>
+      <p>Con estos datos de rotación [pegar datos], identifique causas comunes y sugiera estrategias para retener talento.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Con%20estos%20datos%20de%20rotaci%C3%B3n%20%5Bpegar%20datos%5D%2C%20identifique%20causas%20comunes%20y%20sugiera%20estrategias%20para%20retener%20talento." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Definir indicadores de clima laboral</h3>
+      <p>Sugiera métricas y métodos para medir y mejorar el clima laboral en la empresa.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Sugiera%20m%C3%A9tricas%20y%20m%C3%A9todos%20para%20medir%20y%20mejorar%20el%20clima%20laboral%20en%20la%20empresa." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    </section><section><h2>Políticas y cumplimiento</h2>
+    <div class="prompt-card">
+      <h3>Redactar una política de teletrabajo</h3>
+      <p>Elabore una política que establezca reglas, horarios y responsabilidades para empleados remotos.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Elabore%20una%20pol%C3%ADtica%20que%20establezca%20reglas%2C%20horarios%20y%20responsabilidades%20para%20empleados%20remotos." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Crear un código de conducta</h3>
+      <p>Proponga un código de conducta que establezca valores y comportamientos esperados en la empresa.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Proponga%20un%20c%C3%B3digo%20de%20conducta%20que%20establezca%20valores%20y%20comportamientos%20esperados%20en%20la%20empresa." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Diseñar un manual de políticas de vacaciones</h3>
+      <p>Describa las políticas de solicitud, aprobación y acumulación de vacaciones.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Describa%20las%20pol%C3%ADticas%20de%20solicitud%2C%20aprobaci%C3%B3n%20y%20acumulaci%C3%B3n%20de%20vacaciones." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Establecer políticas de diversidad e inclusión</h3>
+      <p>Redacte un documento que defina los compromisos y prácticas para fomentar la diversidad.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Redacte%20un%20documento%20que%20defina%20los%20compromisos%20y%20pr%C3%A1cticas%20para%20fomentar%20la%20diversidad." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Resumir cambios en la legislación laboral</h3>
+      <p>Explique las últimas actualizaciones en la ley laboral de [país] y cómo afectan a la empresa.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Explique%20las%20%C3%BAltimas%20actualizaciones%20en%20la%20ley%20laboral%20de%20%5Bpa%C3%ADs%5D%20y%20c%C3%B3mo%20afectan%20a%20la%20empresa." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Elaborar un protocolo de acoso laboral</h3>
+      <p>Describa el procedimiento para reportar, investigar y resolver casos de acoso.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Describa%20el%20procedimiento%20para%20reportar%2C%20investigar%20y%20resolver%20casos%20de%20acoso." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    </section><section><h2>Desarrollo y capacitación</h2>
+    <div class="prompt-card">
+      <h3>Diseñar un programa de onboarding para nuevos empleados</h3>
+      <p>Outline un plan de bienvenida para nuevos colaboradores, incluyendo actividades y recursos.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Outline%20un%20plan%20de%20bienvenida%20para%20nuevos%20colaboradores%2C%20incluyendo%20actividades%20y%20recursos." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Crear un calendario de capacitación anual</h3>
+      <p>Programe sesiones de formación para diferentes equipos, especificando temas, fechas y objetivos.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Programe%20sesiones%20de%20formaci%C3%B3n%20para%20diferentes%20equipos%2C%20especificando%20temas%2C%20fechas%20y%20objetivos." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Evaluar la eficacia de la formación</h3>
+      <p>Analice los resultados de estas sesiones [datos] y determine si se cumplieron los objetivos.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Analice%20los%20resultados%20de%20estas%20sesiones%20%5Bdatos%5D%20y%20determine%20si%20se%20cumplieron%20los%20objetivos." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Proponer temas para talleres de habilidades blandas</h3>
+      <p>Sugiera talleres sobre comunicación, liderazgo, trabajo en equipo, etc.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Sugiera%20talleres%20sobre%20comunicaci%C3%B3n%2C%20liderazgo%2C%20trabajo%20en%20equipo%2C%20etc." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Desarrollar una guía de feedback constructivo</h3>
+      <p>Escriba recomendaciones para dar y recibir feedback de manera efectiva en la empresa.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Escriba%20recomendaciones%20para%20dar%20y%20recibir%20feedback%20de%20manera%20efectiva%20en%20la%20empresa." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Crear una encuesta de necesidades de formación</h3>
+      <p>Diseñe preguntas para identificar las áreas en las que los empleados desean capacitarse.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Dise%C3%B1e%20preguntas%20para%20identificar%20las%20%C3%A1reas%20en%20las%20que%20los%20empleados%20desean%20capacitarse." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    </section><section><h2>Comunicación y cultura</h2>
+    <div class="prompt-card">
+      <h3>Redactar boletines internos mensuales</h3>
+      <p>Prepare el guion de un boletín con noticias, aniversarios, logros y eventos de la empresa.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Prepare%20el%20guion%20de%20un%20bolet%C3%ADn%20con%20noticias%2C%20aniversarios%2C%20logros%20y%20eventos%20de%20la%20empresa." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Crear campañas de bienestar</h3>
+      <p>Programe actividades y comunicaciones para promover la salud física y mental de los empleados.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Programe%20actividades%20y%20comunicaciones%20para%20promover%20la%20salud%20f%C3%ADsica%20y%20mental%20de%20los%20empleados." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Planificar un evento de integración</h3>
+      <p>Diseñe un evento (virtual/presencial) para fortalecer las relaciones entre equipos.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Dise%C3%B1e%20un%20evento%20%28virtual/presencial%29%20para%20fortalecer%20las%20relaciones%20entre%20equipos." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Elaborar un manual de cultura empresarial</h3>
+      <p>Defina la misión, visión, valores y rituales de la empresa en un documento de referencia.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Defina%20la%20misi%C3%B3n%2C%20visi%C3%B3n%2C%20valores%20y%20rituales%20de%20la%20empresa%20en%20un%20documento%20de%20referencia." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Diseñar un plan de comunicación en crisis</h3>
+      <p>Genere una guía para comunicar incidentes críticos a empleados y stakeholders.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Genere%20una%20gu%C3%ADa%20para%20comunicar%20incidentes%20cr%C3%ADticos%20a%20empleados%20y%20stakeholders." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Crear un calendario de eventos culturales y festivos</h3>
+      <p>Liste las celebraciones clave de la empresa y actividades asociadas.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Liste%20las%20celebraciones%20clave%20de%20la%20empresa%20y%20actividades%20asociadas." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    </section>
+    <nav><a href='index.html'>← Volver al inicio</a></nav>
+  </div>
+</body>
+</html>

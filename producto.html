@@ -1,0 +1,326 @@
+
+<!DOCTYPE html>
+<html lang='es'>
+<head>
+  <meta charset='UTF-8'>
+  <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+  <title>ChatGPT para producto</title>
+  <link rel='stylesheet' href='style.css'>
+  <script>
+function copyPrompt(button) {
+  const card = button.closest('.prompt-card');
+  const text = card.querySelector('p').innerText;
+  navigator.clipboard.writeText(text).then(() => {
+    const original = button.innerText;
+    button.innerText = 'Copiado';
+    setTimeout(() => { button.innerText = original; }, 1500);
+  });
+}
+</script>
+</head>
+<body>
+  <header>
+    <h1>ChatGPT para producto</h1>
+    <p>Indicaciones centradas en la gestión de productos para guiar el diseño, desarrollo, lanzamiento y análisis de productos.</p>
+  </header>
+  <div class='container'>
+    <section><h2>Investigación y desarrollo de producto</h2>
+    <div class="prompt-card">
+      <h3>Generar un análisis de la competencia</h3>
+      <p>Investigue [nombre del competidor] e identifique las principales características de su producto, ventajas y desventajas en comparación con el nuestro.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Investigue%20%5Bnombre%20del%20competidor%5D%20e%20identifique%20las%20principales%20caracter%C3%ADsticas%20de%20su%20producto%2C%20ventajas%20y%20desventajas%20en%20comparaci%C3%B3n%20con%20el%20nuestro." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Crear un resumen de requisitos de usuario</h3>
+      <p>Tome estas entrevistas de usuario: [pegar notas] y sintetice los requisitos y deseos clave para un nuevo módulo.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Tome%20estas%20entrevistas%20de%20usuario%3A%20%5Bpegar%20notas%5D%20y%20sintetice%20los%20requisitos%20y%20deseos%20clave%20para%20un%20nuevo%20m%C3%B3dulo." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Priorizar el backlog usando el método RICE</h3>
+      <p>Liste estas 10 ideas: [pegar ideas] y priorícelas usando el marco RICE (Reach, Impact, Confidence, Effort). Proporcione una tabla con puntuación.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Liste%20estas%2010%20ideas%3A%20%5Bpegar%20ideas%5D%20y%20prior%C3%ADcelas%20usando%20el%20marco%20RICE%20%28Reach%2C%20Impact%2C%20Confidence%2C%20Effort%29.%20Proporcione%20una%20tabla%20con%20puntuaci%C3%B3n." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Diseñar un prototipo de baja fidelidad</h3>
+      <p>Describa los pasos para crear un prototipo de baja fidelidad de [funcionalidad], incluyendo herramientas recomendadas y elementos clave.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Describa%20los%20pasos%20para%20crear%20un%20prototipo%20de%20baja%20fidelidad%20de%20%5Bfuncionalidad%5D%2C%20incluyendo%20herramientas%20recomendadas%20y%20elementos%20clave." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Evaluar la viabilidad de una nueva función</h3>
+      <p>Analice la viabilidad técnica y comercial de añadir [función]. Considere recursos requeridos, coste y posible impacto.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Analice%20la%20viabilidad%20t%C3%A9cnica%20y%20comercial%20de%20a%C3%B1adir%20%5Bfunci%C3%B3n%5D.%20Considere%20recursos%20requeridos%2C%20coste%20y%20posible%20impacto." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Identificar tendencias de mercado</h3>
+      <p>Investigue las tendencias emergentes en [industria/sector] que podrían influir en nuestro roadmap de producto. Resuma las 5 principales con sus fuentes.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Investigue%20las%20tendencias%20emergentes%20en%20%5Bindustria/sector%5D%20que%20podr%C3%ADan%20influir%20en%20nuestro%20roadmap%20de%20producto.%20Resuma%20las%205%20principales%20con%20sus%20fuentes." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    </section><section><h2>Roadmap y planificación</h2>
+    <div class="prompt-card">
+      <h3>Crear un roadmap trimestral de producto</h3>
+      <p>Utilizando estos objetivos empresariales: [pegar objetivos], elabore un roadmap trimestral con hitos y fechas tentativas.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Utilizando%20estos%20objetivos%20empresariales%3A%20%5Bpegar%20objetivos%5D%2C%20elabore%20un%20roadmap%20trimestral%20con%20hitos%20y%20fechas%20tentativas." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Definir OKRs de producto</h3>
+      <p>Ayude a definir OKRs para el equipo de producto en el próximo trimestre, alineándolos con la visión de la empresa.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Ayude%20a%20definir%20OKRs%20para%20el%20equipo%20de%20producto%20en%20el%20pr%C3%B3ximo%20trimestre%2C%20aline%C3%A1ndolos%20con%20la%20visi%C3%B3n%20de%20la%20empresa." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Desarrollar una estrategia de versionado</h3>
+      <p>Proponga una estrategia para versionar nuestro producto y comunicar cambios a los clientes, incluyendo nomenclatura y frecuencia.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Proponga%20una%20estrategia%20para%20versionar%20nuestro%20producto%20y%20comunicar%20cambios%20a%20los%20clientes%2C%20incluyendo%20nomenclatura%20y%20frecuencia." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Planificar sprints de desarrollo</h3>
+      <p>Genere un plan de 3 sprints de 2 semanas para implementar [función], detallando objetivos y entregables para cada sprint.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Genere%20un%20plan%20de%203%20sprints%20de%202%20semanas%20para%20implementar%20%5Bfunci%C3%B3n%5D%2C%20detallando%20objetivos%20y%20entregables%20para%20cada%20sprint." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Preparar un análisis de impacto</h3>
+      <p>Estime el impacto en los usuarios al reestructurar [característica], incluyendo riesgos y planes de mitigación.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Estime%20el%20impacto%20en%20los%20usuarios%20al%20reestructurar%20%5Bcaracter%C3%ADstica%5D%2C%20incluyendo%20riesgos%20y%20planes%20de%20mitigaci%C3%B3n." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Diseñar una matriz de priorización de características</h3>
+      <p>Construya una matriz (urgencia vs impacto) para clasificar estas solicitudes de clientes: [pegar lista].</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Construya%20una%20matriz%20%28urgencia%20vs%20impacto%29%20para%20clasificar%20estas%20solicitudes%20de%20clientes%3A%20%5Bpegar%20lista%5D." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    </section><section><h2>Lanzamiento y go-to-market</h2>
+    <div class="prompt-card">
+      <h3>Crear un plan de lanzamiento de producto</h3>
+      <p>Desarrolle un plan de lanzamiento para [nueva función/producto], incluyendo mensajes clave, canales y cronograma.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Desarrolle%20un%20plan%20de%20lanzamiento%20para%20%5Bnueva%20funci%C3%B3n/producto%5D%2C%20incluyendo%20mensajes%20clave%2C%20canales%20y%20cronograma." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Redactar notas de lanzamiento</h3>
+      <p>Escriba notas de lanzamiento claras para la versión [x.x], destacando novedades, mejoras y pasos de actualización.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Escriba%20notas%20de%20lanzamiento%20claras%20para%20la%20versi%C3%B3n%20%5Bx.x%5D%2C%20destacando%20novedades%2C%20mejoras%20y%20pasos%20de%20actualizaci%C3%B3n." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Planificar un programa beta</h3>
+      <p>Diseñe un programa beta para probar [característica], con criterios de selección de usuarios, feedback y duración.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Dise%C3%B1e%20un%20programa%20beta%20para%20probar%20%5Bcaracter%C3%ADstica%5D%2C%20con%20criterios%20de%20selecci%C3%B3n%20de%20usuarios%2C%20feedback%20y%20duraci%C3%B3n." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Preparar preguntas frecuentes del lanzamiento</h3>
+      <p>Anticipe y responda a las preguntas que los clientes podrían tener sobre [nueva función].</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Anticipe%20y%20responda%20a%20las%20preguntas%20que%20los%20clientes%20podr%C3%ADan%20tener%20sobre%20%5Bnueva%20funci%C3%B3n%5D." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Elaborar una estrategia de precios</h3>
+      <p>Proponga estrategias de precios para [producto/función], considerando modelos de suscripción, ofertas y comparativas de mercado.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Proponga%20estrategias%20de%20precios%20para%20%5Bproducto/funci%C3%B3n%5D%2C%20considerando%20modelos%20de%20suscripci%C3%B3n%2C%20ofertas%20y%20comparativas%20de%20mercado." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Diseñar materiales para el equipo de ventas</h3>
+      <p>Cree un documento que resuma los beneficios, características y posicionamiento de [producto] para los equipos de ventas.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Cree%20un%20documento%20que%20resuma%20los%20beneficios%2C%20caracter%C3%ADsticas%20y%20posicionamiento%20de%20%5Bproducto%5D%20para%20los%20equipos%20de%20ventas." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    </section><section><h2>Seguimiento y análisis post-lanzamiento</h2>
+    <div class="prompt-card">
+      <h3>Definir métricas de éxito para nuevas funciones</h3>
+      <p>Especifique KPI clave para medir el éxito de [función], como tasa de adopción, retención y satisfacción.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Especifique%20KPI%20clave%20para%20medir%20el%20%C3%A9xito%20de%20%5Bfunci%C3%B3n%5D%2C%20como%20tasa%20de%20adopci%C3%B3n%2C%20retenci%C3%B3n%20y%20satisfacci%C3%B3n." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Analizar feedback post-lanzamiento</h3>
+      <p>Tome estos comentarios de usuarios después del lanzamiento: [pegar comentarios] y sintetice mejoras prioritarias.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Tome%20estos%20comentarios%20de%20usuarios%20despu%C3%A9s%20del%20lanzamiento%3A%20%5Bpegar%20comentarios%5D%20y%20sintetice%20mejoras%20prioritarias." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Comparar el uso antes y después del lanzamiento</h3>
+      <p>Con estos datos [antes y después], determine si la nueva función mejoró la retención y el uso.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Con%20estos%20datos%20%5Bantes%20y%20despu%C3%A9s%5D%2C%20determine%20si%20la%20nueva%20funci%C3%B3n%20mejor%C3%B3%20la%20retenci%C3%B3n%20y%20el%20uso." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Crear un informe de rendimiento del producto</h3>
+      <p>Prepare un informe mensual que incluya métricas clave, tendencias y recomendaciones.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Prepare%20un%20informe%20mensual%20que%20incluya%20m%C3%A9tricas%20clave%2C%20tendencias%20y%20recomendaciones." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Proponer iteraciones basadas en datos</h3>
+      <p>A partir de estos resultados de experimentos A/B: [datos], sugiera cambios para optimizar la interfaz.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=A%20partir%20de%20estos%20resultados%20de%20experimentos%20A/B%3A%20%5Bdatos%5D%2C%20sugiera%20cambios%20para%20optimizar%20la%20interfaz." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Diseñar encuestas de satisfacción</h3>
+      <p>Genere una encuesta para evaluar la satisfacción con la última versión, incluyendo escalas y preguntas abiertas.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Genere%20una%20encuesta%20para%20evaluar%20la%20satisfacci%C3%B3n%20con%20la%20%C3%BAltima%20versi%C3%B3n%2C%20incluyendo%20escalas%20y%20preguntas%20abiertas." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    </section><section><h2>Documentación y colaboración</h2>
+    <div class="prompt-card">
+      <h3>Redactar un documento de especificaciones</h3>
+      <p>Cree un documento de especificaciones detallado para [característica], con alcance, criterios de aceptación y dependencias.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Cree%20un%20documento%20de%20especificaciones%20detallado%20para%20%5Bcaracter%C3%ADstica%5D%2C%20con%20alcance%2C%20criterios%20de%20aceptaci%C3%B3n%20y%20dependencias." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Crear una guía para nuevos miembros de equipo de producto</h3>
+      <p>Elabore un onboarding de producto con visión, usuarios, herramientas y procesos clave.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Elabore%20un%20onboarding%20de%20producto%20con%20visi%C3%B3n%2C%20usuarios%2C%20herramientas%20y%20procesos%20clave." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Generar notas de reunión ejecutivas</h3>
+      <p>Resuma esta reunión de roadmap: [pegar notas] en puntos de acción claros y responsables.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Resuma%20esta%20reuni%C3%B3n%20de%20roadmap%3A%20%5Bpegar%20notas%5D%20en%20puntos%20de%20acci%C3%B3n%20claros%20y%20responsables." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Diseñar un template de user story</h3>
+      <p>Proponga una plantilla para escribir user stories, incluyendo formato y criterios de aceptación.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Proponga%20una%20plantilla%20para%20escribir%20user%20stories%2C%20incluyendo%20formato%20y%20criterios%20de%20aceptaci%C3%B3n." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Definir un workflow de colaboración</h3>
+      <p>Describa cómo los equipos de UX, ingeniería y marketing deben colaborar en el desarrollo de un nuevo módulo.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Describa%20c%C3%B3mo%20los%20equipos%20de%20UX%2C%20ingenier%C3%ADa%20y%20marketing%20deben%20colaborar%20en%20el%20desarrollo%20de%20un%20nuevo%20m%C3%B3dulo." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Elaborar una sección de preguntas frecuentes internas</h3>
+      <p>Recopile y responda preguntas habituales que el equipo de soporte hace al equipo de producto sobre funcionalidades.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Recopile%20y%20responda%20preguntas%20habituales%20que%20el%20equipo%20de%20soporte%20hace%20al%20equipo%20de%20producto%20sobre%20funcionalidades." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    </section>
+    <nav><a href='index.html'>← Volver al inicio</a></nav>
+  </div>
+</body>
+</html>

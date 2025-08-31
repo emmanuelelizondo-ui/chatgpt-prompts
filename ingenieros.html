@@ -1,0 +1,326 @@
+
+<!DOCTYPE html>
+<html lang='es'>
+<head>
+  <meta charset='UTF-8'>
+  <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+  <title>ChatGPT para ingenieros</title>
+  <link rel='stylesheet' href='style.css'>
+  <script>
+function copyPrompt(button) {
+  const card = button.closest('.prompt-card');
+  const text = card.querySelector('p').innerText;
+  navigator.clipboard.writeText(text).then(() => {
+    const original = button.innerText;
+    button.innerText = 'Copiado';
+    setTimeout(() => { button.innerText = original; }, 1500);
+  });
+}
+</script>
+</head>
+<body>
+  <header>
+    <h1>ChatGPT para ingenieros</h1>
+    <p>Indicaciones diseñadas para apoyar a los ingenieros en tareas de codificación, depuración, documentación y mejora de procesos.</p>
+  </header>
+  <div class='container'>
+    <section><h2>Codificación y desarrollo</h2>
+    <div class="prompt-card">
+      <h3>Generar un fragmento de código de ejemplo</h3>
+      <p>Cree un ejemplo de código en [lenguaje] que muestre cómo implementar [función].</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Cree%20un%20ejemplo%20de%20c%C3%B3digo%20en%20%5Blenguaje%5D%20que%20muestre%20c%C3%B3mo%20implementar%20%5Bfunci%C3%B3n%5D." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Explicar un fragmento de código complicado</h3>
+      <p>Analice el siguiente código [pegar código] y explique su funcionalidad paso a paso.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Analice%20el%20siguiente%20c%C3%B3digo%20%5Bpegar%20c%C3%B3digo%5D%20y%20explique%20su%20funcionalidad%20paso%20a%20paso." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Convertir código entre lenguajes</h3>
+      <p>Convierta este código de [lenguaje A] a [lenguaje B]: [pegar código].</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Convierta%20este%20c%C3%B3digo%20de%20%5Blenguaje%20A%5D%20a%20%5Blenguaje%20B%5D%3A%20%5Bpegar%20c%C3%B3digo%5D." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Sugerir arquitectura para un microservicio</h3>
+      <p>Proponga una arquitectura de microservicio para [caso de uso], incluyendo componentes y tecnologías.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Proponga%20una%20arquitectura%20de%20microservicio%20para%20%5Bcaso%20de%20uso%5D%2C%20incluyendo%20componentes%20y%20tecnolog%C3%ADas." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Diseñar una API RESTful</h3>
+      <p>Defina los endpoints, métodos y esquema de respuesta para una API que gestione [recurso].</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Defina%20los%20endpoints%2C%20m%C3%A9todos%20y%20esquema%20de%20respuesta%20para%20una%20API%20que%20gestione%20%5Brecurso%5D." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Crear pruebas unitarias</h3>
+      <p>Escriba casos de prueba unitarios para la función [descripción], asegurando cobertura de escenarios edge.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Escriba%20casos%20de%20prueba%20unitarios%20para%20la%20funci%C3%B3n%20%5Bdescripci%C3%B3n%5D%2C%20asegurando%20cobertura%20de%20escenarios%20edge." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    </section><section><h2>Depuración y optimización</h2>
+    <div class="prompt-card">
+      <h3>Identificar bugs en el código</h3>
+      <p>Revise el siguiente código [pegar código] y señale errores lógicos o de sintaxis comunes.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Revise%20el%20siguiente%20c%C3%B3digo%20%5Bpegar%20c%C3%B3digo%5D%20y%20se%C3%B1ale%20errores%20l%C3%B3gicos%20o%20de%20sintaxis%20comunes." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Optimizar rendimiento de una consulta</h3>
+      <p>Mejore esta consulta SQL [pegar consulta] para reducir tiempo de respuesta y uso de recursos.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Mejore%20esta%20consulta%20SQL%20%5Bpegar%20consulta%5D%20para%20reducir%20tiempo%20de%20respuesta%20y%20uso%20de%20recursos." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Proponer mejoras de rendimiento para una aplicación web</h3>
+      <p>Analice un sitio [url] y sugiera cinco optimizaciones para mejorar la velocidad de carga.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Analice%20un%20sitio%20%5Burl%5D%20y%20sugiera%20cinco%20optimizaciones%20para%20mejorar%20la%20velocidad%20de%20carga." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Diagnosticar problemas de memoria</h3>
+      <p>Dado este log de uso de memoria [datos], identifique posibles fugas y proponga soluciones.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Dado%20este%20log%20de%20uso%20de%20memoria%20%5Bdatos%5D%2C%20identifique%20posibles%20fugas%20y%20proponga%20soluciones." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Refactorizar código heredado</h3>
+      <p>Sugiera cómo refactorizar este módulo monolítico [pegar código] para mejorar la mantenibilidad.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Sugiera%20c%C3%B3mo%20refactorizar%20este%20m%C3%B3dulo%20monol%C3%ADtico%20%5Bpegar%20c%C3%B3digo%5D%20para%20mejorar%20la%20mantenibilidad." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Evaluar tiempos de ejecución</h3>
+      <p>Compare diferentes algoritmos para [tarea] en términos de complejidad y rendimiento.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Compare%20diferentes%20algoritmos%20para%20%5Btarea%5D%20en%20t%C3%A9rminos%20de%20complejidad%20y%20rendimiento." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    </section><section><h2>Herramientas y frameworks</h2>
+    <div class="prompt-card">
+      <h3>Recomendar librerías para [propósito]</h3>
+      <p>Sugiera 3 librerías en [lenguaje] para manejar [tarea].</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Sugiera%203%20librer%C3%ADas%20en%20%5Blenguaje%5D%20para%20manejar%20%5Btarea%5D." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Configurar un entorno de desarrollo</h3>
+      <p>Describa los pasos para configurar un entorno de desarrollo para [tecnología], incluyendo dependencias.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Describa%20los%20pasos%20para%20configurar%20un%20entorno%20de%20desarrollo%20para%20%5Btecnolog%C3%ADa%5D%2C%20incluyendo%20dependencias." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Explicar las mejores prácticas de Docker</h3>
+      <p>Proporcione consejos para crear imágenes Docker eficientes y seguras.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Proporcione%20consejos%20para%20crear%20im%C3%A1genes%20Docker%20eficientes%20y%20seguras." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Describir el flujo CI/CD ideal</h3>
+      <p>Genere un pipeline de CI/CD para un proyecto de [lenguaje/plataforma], detallando etapas y herramientas.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Genere%20un%20pipeline%20de%20CI/CD%20para%20un%20proyecto%20de%20%5Blenguaje/plataforma%5D%2C%20detallando%20etapas%20y%20herramientas." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Comparar frameworks</h3>
+      <p>Compare [Framework A] y [Framework B] para desarrollar [tipo de aplicación], resaltando ventajas y desventajas.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Compare%20%5BFramework%20A%5D%20y%20%5BFramework%20B%5D%20para%20desarrollar%20%5Btipo%20de%20aplicaci%C3%B3n%5D%2C%20resaltando%20ventajas%20y%20desventajas." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Integrar un servicio externo</h3>
+      <p>Explique cómo integrar [servicio API] en una aplicación existente, con pasos y consideraciones de seguridad.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Explique%20c%C3%B3mo%20integrar%20%5Bservicio%20API%5D%20en%20una%20aplicaci%C3%B3n%20existente%2C%20con%20pasos%20y%20consideraciones%20de%20seguridad." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    </section><section><h2>Documentación y colaboración</h2>
+    <div class="prompt-card">
+      <h3>Crear documentación de API</h3>
+      <p>Escriba documentación clara para los endpoints descritos, incluyendo ejemplos de solicitud y respuesta.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Escriba%20documentaci%C3%B3n%20clara%20para%20los%20endpoints%20descritos%2C%20incluyendo%20ejemplos%20de%20solicitud%20y%20respuesta." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Generar un README para un repositorio</h3>
+      <p>Produzca un README que explique cómo instalar, usar y contribuir a [proyecto].</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Produzca%20un%20README%20que%20explique%20c%C3%B3mo%20instalar%2C%20usar%20y%20contribuir%20a%20%5Bproyecto%5D." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Resumir discusión técnica</h3>
+      <p>Tome este hilo de discusión [texto] y resuma decisiones y próximos pasos para un acta de reunión.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Tome%20este%20hilo%20de%20discusi%C3%B3n%20%5Btexto%5D%20y%20resuma%20decisiones%20y%20pr%C3%B3ximos%20pasos%20para%20un%20acta%20de%20reuni%C3%B3n." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Establecer convenciones de codificación</h3>
+      <p>Defina un conjunto de reglas y estilo de codificación para el equipo en [lenguaje].</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Defina%20un%20conjunto%20de%20reglas%20y%20estilo%20de%20codificaci%C3%B3n%20para%20el%20equipo%20en%20%5Blenguaje%5D." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Escribir un manual de operaciones</h3>
+      <p>Cree un runbook que describa cómo solucionar problemas frecuentes con [aplicación/servicio].</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Cree%20un%20runbook%20que%20describa%20c%C3%B3mo%20solucionar%20problemas%20frecuentes%20con%20%5Baplicaci%C3%B3n/servicio%5D." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Proponer un plan de mentoría</h3>
+      <p>Diseñe un programa de mentoría técnica para nuevos desarrolladores, incluyendo objetivos y actividades.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Dise%C3%B1e%20un%20programa%20de%20mentor%C3%ADa%20t%C3%A9cnica%20para%20nuevos%20desarrolladores%2C%20incluyendo%20objetivos%20y%20actividades." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    </section><section><h2>Innovación y aprendizaje continuo</h2>
+    <div class="prompt-card">
+      <h3>Investigar nuevas tecnologías</h3>
+      <p>Investigue tecnologías emergentes en [área] y cómo podrían aplicarse a nuestros proyectos.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Investigue%20tecnolog%C3%ADas%20emergentes%20en%20%5B%C3%A1rea%5D%20y%20c%C3%B3mo%20podr%C3%ADan%20aplicarse%20a%20nuestros%20proyectos." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Sugerir proyectos de aprendizaje</h3>
+      <p>Proponga 5 proyectos de código abierto que sirvan para aprender [tema].</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Proponga%205%20proyectos%20de%20c%C3%B3digo%20abierto%20que%20sirvan%20para%20aprender%20%5Btema%5D." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Crear un plan de capacitación</h3>
+      <p>Elabore un plan de capacitación de 3 meses para mejorar las habilidades en [tecnología].</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Elabore%20un%20plan%20de%20capacitaci%C3%B3n%20de%203%20meses%20para%20mejorar%20las%20habilidades%20en%20%5Btecnolog%C3%ADa%5D." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Resumir un artículo técnico</h3>
+      <p>Lea este artículo [enlace] y resuma sus puntos clave en un párrafo.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Lea%20este%20art%C3%ADculo%20%5Benlace%5D%20y%20resuma%20sus%20puntos%20clave%20en%20un%20p%C3%A1rrafo." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Comparar lenguajes de programación</h3>
+      <p>Explique las diferencias clave entre [Lenguaje A] y [Lenguaje B] en términos de rendimiento y comunidad.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Explique%20las%20diferencias%20clave%20entre%20%5BLenguaje%20A%5D%20y%20%5BLenguaje%20B%5D%20en%20t%C3%A9rminos%20de%20rendimiento%20y%20comunidad." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Evaluar herramientas de automoción</h3>
+      <p>Analice estas herramientas de automatización [lista] y recomiende cuál se adapta mejor a nuestras necesidades.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Analice%20estas%20herramientas%20de%20automatizaci%C3%B3n%20%5Blista%5D%20y%20recomiende%20cu%C3%A1l%20se%20adapta%20mejor%20a%20nuestras%20necesidades." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    </section>
+    <nav><a href='index.html'>← Volver al inicio</a></nav>
+  </div>
+</body>
+</html>

@@ -1,0 +1,326 @@
+
+<!DOCTYPE html>
+<html lang='es'>
+<head>
+  <meta charset='UTF-8'>
+  <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+  <title>ChatGPT para finanzas</title>
+  <link rel='stylesheet' href='style.css'>
+  <script>
+function copyPrompt(button) {
+  const card = button.closest('.prompt-card');
+  const text = card.querySelector('p').innerText;
+  navigator.clipboard.writeText(text).then(() => {
+    const original = button.innerText;
+    button.innerText = 'Copiado';
+    setTimeout(() => { button.innerText = original; }, 1500);
+  });
+}
+</script>
+</head>
+<body>
+  <header>
+    <h1>ChatGPT para finanzas</h1>
+    <p>Indicaciones para la gestión financiera, análisis y planificación presupuestaria.</p>
+  </header>
+  <div class='container'>
+    <section><h2>Planificación y presupuestos</h2>
+    <div class="prompt-card">
+      <h3>Crear un presupuesto operativo anual</h3>
+      <p>Elabore un presupuesto detallado para el próximo año fiscal, incluyendo ingresos y gastos proyectados.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Elabore%20un%20presupuesto%20detallado%20para%20el%20pr%C3%B3ximo%20a%C3%B1o%20fiscal%2C%20incluyendo%20ingresos%20y%20gastos%20proyectados." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Diseñar un modelo de flujo de caja</h3>
+      <p>Genere un modelo mensual de cash flow para visualizar entradas y salidas.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Genere%20un%20modelo%20mensual%20de%20cash%20flow%20para%20visualizar%20entradas%20y%20salidas." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Calcular el punto de equilibrio</h3>
+      <p>Determine cuántas unidades de [producto] debemos vender para cubrir costos.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Determine%20cu%C3%A1ntas%20unidades%20de%20%5Bproducto%5D%20debemos%20vender%20para%20cubrir%20costos." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Elaborar un plan de reducción de costos</h3>
+      <p>Identifique áreas donde podemos reducir gastos sin comprometer la calidad.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Identifique%20%C3%A1reas%20donde%20podemos%20reducir%20gastos%20sin%20comprometer%20la%20calidad." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Preparar un análisis de inversiones</h3>
+      <p>Evalúe varias oportunidades de inversión y recomiende dónde asignar capital.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Eval%C3%BAe%20varias%20oportunidades%20de%20inversi%C3%B3n%20y%20recomiende%20d%C3%B3nde%20asignar%20capital." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Estimar necesidades de capital de trabajo</h3>
+      <p>Calcule el capital de trabajo requerido para sostener operaciones durante [periodo].</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Calcule%20el%20capital%20de%20trabajo%20requerido%20para%20sostener%20operaciones%20durante%20%5Bperiodo%5D." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    </section><section><h2>Análisis financiero y reporting</h2>
+    <div class="prompt-card">
+      <h3>Analizar estados financieros</h3>
+      <p>Revise este estado de resultados y balance general [pegar documento] y resuma la salud financiera.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Revise%20este%20estado%20de%20resultados%20y%20balance%20general%20%5Bpegar%20documento%5D%20y%20resuma%20la%20salud%20financiera." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Calcular ratios financieros clave</h3>
+      <p>Con estos datos [pegar cifras], compute márgenes, rotación de activos y liquidez.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Con%20estos%20datos%20%5Bpegar%20cifras%5D%2C%20compute%20m%C3%A1rgenes%2C%20rotaci%C3%B3n%20de%20activos%20y%20liquidez." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Crear un informe de variaciones presupuestarias</h3>
+      <p>Compare el gasto real con el presupuesto y explique desviaciones.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Compare%20el%20gasto%20real%20con%20el%20presupuesto%20y%20explique%20desviaciones." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Evaluar la rentabilidad por línea de producto</h3>
+      <p>Determine el margen de beneficio de cada línea y recomiende acciones.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Determine%20el%20margen%20de%20beneficio%20de%20cada%20l%C3%ADnea%20y%20recomiende%20acciones." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Generar gráficos financieros</h3>
+      <p>Proporcione instrucciones para visualizar tendencias de ingresos y gastos usando [herramienta].</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Proporcione%20instrucciones%20para%20visualizar%20tendencias%20de%20ingresos%20y%20gastos%20usando%20%5Bherramienta%5D." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Realizar análisis horizontal y vertical</h3>
+      <p>Aplique análisis horizontal y vertical a estos estados financieros [datos].</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Aplique%20an%C3%A1lisis%20horizontal%20y%20vertical%20a%20estos%20estados%20financieros%20%5Bdatos%5D." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    </section><section><h2>Gestión de riesgos y cumplimiento</h2>
+    <div class="prompt-card">
+      <h3>Identificar riesgos financieros</h3>
+      <p>Enumere los principales riesgos que enfrenta la empresa (crédito, mercado, liquidez) y estrategias para mitigarlos.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Enumere%20los%20principales%20riesgos%20que%20enfrenta%20la%20empresa%20%28cr%C3%A9dito%2C%20mercado%2C%20liquidez%29%20y%20estrategias%20para%20mitigarlos." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Evaluar la exposición cambiaria</h3>
+      <p>Analice cómo las fluctuaciones de divisas afectan nuestros resultados y sugiera coberturas.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Analice%20c%C3%B3mo%20las%20fluctuaciones%20de%20divisas%20afectan%20nuestros%20resultados%20y%20sugiera%20coberturas." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Diseñar controles internos</h3>
+      <p>Proponga controles para prevenir fraudes y errores en los procesos financieros.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Proponga%20controles%20para%20prevenir%20fraudes%20y%20errores%20en%20los%20procesos%20financieros." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Cumplir con regulaciones fiscales</h3>
+      <p>Resuma las obligaciones fiscales de la empresa en [país], incluyendo fechas clave.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Resuma%20las%20obligaciones%20fiscales%20de%20la%20empresa%20en%20%5Bpa%C3%ADs%5D%2C%20incluyendo%20fechas%20clave." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Revisar políticas de gastos</h3>
+      <p>Actualice las políticas de reembolso y gasto de empleados para garantizar el cumplimiento.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Actualice%20las%20pol%C3%ADticas%20de%20reembolso%20y%20gasto%20de%20empleados%20para%20garantizar%20el%20cumplimiento." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Elaborar un plan de auditoría interna</h3>
+      <p>Genere un cronograma y alcance para auditar las áreas financieras críticas.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Genere%20un%20cronograma%20y%20alcance%20para%20auditar%20las%20%C3%A1reas%20financieras%20cr%C3%ADticas." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    </section><section><h2>Estrategia y crecimiento financiero</h2>
+    <div class="prompt-card">
+      <h3>Evaluar opciones de financiamiento</h3>
+      <p>Compare ventajas y desventajas de deuda, capital propio y financiamiento híbrido.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Compare%20ventajas%20y%20desventajas%20de%20deuda%2C%20capital%20propio%20y%20financiamiento%20h%C3%ADbrido." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Calcular el valor de la empresa</h3>
+      <p>Utilice métodos como flujo de caja descontado o múltiplos de EBITDA para estimar el valor.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Utilice%20m%C3%A9todos%20como%20flujo%20de%20caja%20descontado%20o%20m%C3%BAltiplos%20de%20EBITDA%20para%20estimar%20el%20valor." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Analizar fusiones y adquisiciones</h3>
+      <p>Valore la posible fusión con [empresa], identificando sinergias y riesgos.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Valore%20la%20posible%20fusi%C3%B3n%20con%20%5Bempresa%5D%2C%20identificando%20sinergias%20y%20riesgos." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Planificar un programa de stock options</h3>
+      <p>Diseñe un esquema de opciones sobre acciones para empleados, detallando porcentajes y condiciones.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Dise%C3%B1e%20un%20esquema%20de%20opciones%20sobre%20acciones%20para%20empleados%2C%20detallando%20porcentajes%20y%20condiciones." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Proyectar el crecimiento de ingresos</h3>
+      <p>Basado en datos históricos [datos], proyecte ingresos para los próximos 3 años.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Basado%20en%20datos%20hist%C3%B3ricos%20%5Bdatos%5D%2C%20proyecte%20ingresos%20para%20los%20pr%C3%B3ximos%203%20a%C3%B1os." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Revisar la estructura de costes</h3>
+      <p>Analice la estructura de costes fija y variable y proponga optimizaciones.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Analice%20la%20estructura%20de%20costes%20fija%20y%20variable%20y%20proponga%20optimizaciones." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    </section><section><h2>Comunicación financiera y visualización</h2>
+    <div class="prompt-card">
+      <h3>Redactar un informe para inversionistas</h3>
+      <p>Prepare un reporte conciso con resultados financieros y perspectivas.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Prepare%20un%20reporte%20conciso%20con%20resultados%20financieros%20y%20perspectivas." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Crear un resumen ejecutivo de finanzas</h3>
+      <p>Resuma los indicadores financieros clave para la junta directiva.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Resuma%20los%20indicadores%20financieros%20clave%20para%20la%20junta%20directiva." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Diseñar diapositivas para presentación de resultados</h3>
+      <p>Sugiera el contenido y orden de una presentación trimestral.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Sugiera%20el%20contenido%20y%20orden%20de%20una%20presentaci%C3%B3n%20trimestral." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Traducir métricas financieras para público no experto</h3>
+      <p>Explique conceptos como EBITDA, flujo de caja y ROI en términos simples.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Explique%20conceptos%20como%20EBITDA%2C%20flujo%20de%20caja%20y%20ROI%20en%20t%C3%A9rminos%20simples." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Preparar un press release sobre resultados</h3>
+      <p>Escriba un comunicado de prensa anunciando los resultados trimestrales.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Escriba%20un%20comunicado%20de%20prensa%20anunciando%20los%20resultados%20trimestrales." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Crear dashboards interactivos</h3>
+      <p>Describa cómo construir un dashboard en [software] para monitorear KPIs financieros.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Describa%20c%C3%B3mo%20construir%20un%20dashboard%20en%20%5Bsoftware%5D%20para%20monitorear%20KPIs%20financieros." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    </section>
+    <nav><a href='index.html'>← Volver al inicio</a></nav>
+  </div>
+</body>
+</html>

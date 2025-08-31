@@ -1,0 +1,326 @@
+
+<!DOCTYPE html>
+<html lang='es'>
+<head>
+  <meta charset='UTF-8'>
+  <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+  <title>ChatGPT para ejecutivos</title>
+  <link rel='stylesheet' href='style.css'>
+  <script>
+function copyPrompt(button) {
+  const card = button.closest('.prompt-card');
+  const text = card.querySelector('p').innerText;
+  navigator.clipboard.writeText(text).then(() => {
+    const original = button.innerText;
+    button.innerText = 'Copiado';
+    setTimeout(() => { button.innerText = original; }, 1500);
+  });
+}
+</script>
+</head>
+<body>
+  <header>
+    <h1>ChatGPT para ejecutivos</h1>
+    <p>Indicaciones para ejecutivos para análisis estratégico, financiero, gestión de stakeholders y comunicación de alto nivel.</p>
+  </header>
+  <div class='container'>
+    <section><h2>Estrategia corporativa</h2>
+    <div class="prompt-card">
+      <h3>Elaborar una visión y misión revisadas</h3>
+      <p>Redefina la misión y visión de la compañía para alinearlas con nuevos objetivos.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Redefina%20la%20misi%C3%B3n%20y%20visi%C3%B3n%20de%20la%20compa%C3%B1%C3%ADa%20para%20alinearlas%20con%20nuevos%20objetivos." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Desarrollar una estrategia de expansión internacional</h3>
+      <p>Diseñe un plan para entrar en [región/país], considerando mercado, competencia y regulaciones.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Dise%C3%B1e%20un%20plan%20para%20entrar%20en%20%5Bregi%C3%B3n/pa%C3%ADs%5D%2C%20considerando%20mercado%2C%20competencia%20y%20regulaciones." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Crear un análisis de escenario</h3>
+      <p>Prepare tres escenarios (pesimista, base, optimista) para el crecimiento de la empresa en los próximos 5 años.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Prepare%20tres%20escenarios%20%28pesimista%2C%20base%2C%20optimista%29%20para%20el%20crecimiento%20de%20la%20empresa%20en%20los%20pr%C3%B3ximos%205%20a%C3%B1os." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Definir una estrategia de innovación</h3>
+      <p>Sugiera iniciativas para fomentar la innovación interna y externa.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Sugiera%20iniciativas%20para%20fomentar%20la%20innovaci%C3%B3n%20interna%20y%20externa." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Evaluar oportunidades de adquisición</h3>
+      <p>Analice la idoneidad de adquirir [empresa], considerando sinergias y riesgos.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Analice%20la%20idoneidad%20de%20adquirir%20%5Bempresa%5D%2C%20considerando%20sinergias%20y%20riesgos." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Diseñar un modelo de negocio alternativo</h3>
+      <p>Explore un modelo de negocio innovador, como suscripción, marketplace o freemium.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Explore%20un%20modelo%20de%20negocio%20innovador%2C%20como%20suscripci%C3%B3n%2C%20marketplace%20o%20freemium." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    </section><section><h2>Análisis financiero y KPIs</h2>
+    <div class="prompt-card">
+      <h3>Preparar un informe financiero trimestral</h3>
+      <p>Resuma ingresos, gastos, EBITDA y comparaciones con el trimestre anterior.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Resuma%20ingresos%2C%20gastos%2C%20EBITDA%20y%20comparaciones%20con%20el%20trimestre%20anterior." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Calcular métricas clave SaaS</h3>
+      <p>Determine ARR, MRR, churn, LTV y CAC a partir de estos datos [pegar datos].</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Determine%20ARR%2C%20MRR%2C%20churn%2C%20LTV%20y%20CAC%20a%20partir%20de%20estos%20datos%20%5Bpegar%20datos%5D." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Crear un dashboard financiero</h3>
+      <p>Diseñe un tablero con métricas financieras y alertas, destacando tendencias.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Dise%C3%B1e%20un%20tablero%20con%20m%C3%A9tricas%20financieras%20y%20alertas%2C%20destacando%20tendencias." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Realizar un análisis de sensibilidad</h3>
+      <p>Evalúe cómo cambios en variables clave (precio, volumen, costos) afectan los resultados.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Eval%C3%BAe%20c%C3%B3mo%20cambios%20en%20variables%20clave%20%28precio%2C%20volumen%2C%20costos%29%20afectan%20los%20resultados." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Establecer presupuestos para departamentos</h3>
+      <p>Asigne recursos financieros a cada área basándose en metas y ROI esperado.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Asigne%20recursos%20financieros%20a%20cada%20%C3%A1rea%20bas%C3%A1ndose%20en%20metas%20y%20ROI%20esperado." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Evaluar el impacto de iniciativas estratégicas</h3>
+      <p>Analice el retorno de inversiones en [proyecto/área] y recomiende continuar o ajustar.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Analice%20el%20retorno%20de%20inversiones%20en%20%5Bproyecto/%C3%A1rea%5D%20y%20recomiende%20continuar%20o%20ajustar." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    </section><section><h2>Gestión de stakeholders y gobierno corporativo</h2>
+    <div class="prompt-card">
+      <h3>Elaborar un plan de comunicación con inversionistas</h3>
+      <p>Prepare una agenda para la próxima reunión con inversionistas, incluyendo métricas y narrativas clave.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Prepare%20una%20agenda%20para%20la%20pr%C3%B3xima%20reuni%C3%B3n%20con%20inversionistas%2C%20incluyendo%20m%C3%A9tricas%20y%20narrativas%20clave." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Crear un mapeo de stakeholders</h3>
+      <p>Identifique y clasifique stakeholders internos y externos según interés e influencia.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Identifique%20y%20clasifique%20stakeholders%20internos%20y%20externos%20seg%C3%BAn%20inter%C3%A9s%20e%20influencia." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Redactar un informe para el consejo de administración</h3>
+      <p>Resuma el desempeño y decisiones estratégicas para la próxima reunión del consejo.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Resuma%20el%20desempe%C3%B1o%20y%20decisiones%20estrat%C3%A9gicas%20para%20la%20pr%C3%B3xima%20reuni%C3%B3n%20del%20consejo." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Diseñar una política de responsabilidad social</h3>
+      <p>Establezca objetivos y acciones para la responsabilidad social corporativa.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Establezca%20objetivos%20y%20acciones%20para%20la%20responsabilidad%20social%20corporativa." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Proponer iniciativas ESG</h3>
+      <p>Sugiera iniciativas ambientales, sociales y de gobernanza alineadas con la visión de la empresa.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Sugiera%20iniciativas%20ambientales%2C%20sociales%20y%20de%20gobernanza%20alineadas%20con%20la%20visi%C3%B3n%20de%20la%20empresa." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Crear un plan de sucesión para el equipo ejecutivo</h3>
+      <p>Identifique candidatos potenciales y planes de desarrollo para roles críticos.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Identifique%20candidatos%20potenciales%20y%20planes%20de%20desarrollo%20para%20roles%20cr%C3%ADticos." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    </section><section><h2>Innovación y tendencias</h2>
+    <div class="prompt-card">
+      <h3>Investigar tecnologías disruptivas</h3>
+      <p>Examine cómo tecnologías como IA, blockchain, etc., podrían impactar nuestro sector.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Examine%20c%C3%B3mo%20tecnolog%C3%ADas%20como%20IA%2C%20blockchain%2C%20etc.%2C%20podr%C3%ADan%20impactar%20nuestro%20sector." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Analizar movimientos de la competencia</h3>
+      <p>Revise noticias recientes sobre competidores y extraiga lecciones estratégicas.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Revise%20noticias%20recientes%20sobre%20competidores%20y%20extraiga%20lecciones%20estrat%C3%A9gicas." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Identificar socios estratégicos potenciales</h3>
+      <p>Proponga empresas o instituciones con las que se podría asociar para crecer.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Proponga%20empresas%20o%20instituciones%20con%20las%20que%20se%20podr%C3%ADa%20asociar%20para%20crecer." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Diseñar un programa de intraemprendimiento</h3>
+      <p>Estructure un programa para fomentar nuevas ideas dentro de la empresa.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Estructure%20un%20programa%20para%20fomentar%20nuevas%20ideas%20dentro%20de%20la%20empresa." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Evaluar oportunidades en nuevos mercados</h3>
+      <p>Analice los pros y contras de entrar en [sector/vertical].</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Analice%20los%20pros%20y%20contras%20de%20entrar%20en%20%5Bsector/vertical%5D." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Crear un calendario de tendencias</h3>
+      <p>Compile un cronograma de tendencias emergentes relevantes para tomar decisiones informadas.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Compile%20un%20cronograma%20de%20tendencias%20emergentes%20relevantes%20para%20tomar%20decisiones%20informadas." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    </section><section><h2>Comunicación y liderazgo de alto nivel</h2>
+    <div class="prompt-card">
+      <h3>Redactar un mensaje a toda la empresa</h3>
+      <p>Escriba un mensaje motivador sobre la visión futura de la compañía.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Escriba%20un%20mensaje%20motivador%20sobre%20la%20visi%C3%B3n%20futura%20de%20la%20compa%C3%B1%C3%ADa." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Preparar un discurso para inversionistas</h3>
+      <p>Elabore un discurso que resuma logros, desafíos y planes futuros.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Elabore%20un%20discurso%20que%20resuma%20logros%2C%20desaf%C3%ADos%20y%20planes%20futuros." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Crear talking points para entrevistas</h3>
+      <p>Defina los puntos clave que un ejecutivo debe comunicar en una entrevista con medios.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Defina%20los%20puntos%20clave%20que%20un%20ejecutivo%20debe%20comunicar%20en%20una%20entrevista%20con%20medios." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Diseñar una estrategia de presencia en medios</h3>
+      <p>Sugiera acciones para mejorar la visibilidad y reputación de la empresa.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Sugiera%20acciones%20para%20mejorar%20la%20visibilidad%20y%20reputaci%C3%B3n%20de%20la%20empresa." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Elaborar un protocolo de crisis</h3>
+      <p>Describa los pasos que la dirección debe seguir ante una crisis reputacional.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Describa%20los%20pasos%20que%20la%20direcci%C3%B3n%20debe%20seguir%20ante%20una%20crisis%20reputacional." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    
+
+    <div class="prompt-card">
+      <h3>Establecer rutinas de liderazgo</h3>
+      <p>Proporcione consejos sobre cómo mantener comunicación constante y alineación con los equipos.</p>
+      <div class="prompt-actions">
+        <button onclick="copyPrompt(this)">Copiar</button>
+        <a href="https://chatgpt.com/?q=Proporcione%20consejos%20sobre%20c%C3%B3mo%20mantener%20comunicaci%C3%B3n%20constante%20y%20alineaci%C3%B3n%20con%20los%20equipos." target="_blank" rel="noopener noreferrer">Abrir en ChatGPT</a>
+      </div>
+    </div>
+    </section>
+    <nav><a href='index.html'>← Volver al inicio</a></nav>
+  </div>
+</body>
+</html>
